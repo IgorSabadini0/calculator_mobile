@@ -28,7 +28,7 @@ A simple and functional calculator application developed with **React Native** a
 ### Step by Step
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/calculator_mobile.git]
+    git clone [https://github.com/IgorSabadini0/calculator_mobile.git]
     ```
 
 2.  **Navigate to the project folder:**
