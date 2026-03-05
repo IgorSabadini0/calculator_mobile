@@ -12,6 +12,13 @@ export default function App() {
 	const [operacao, setOperacao] = useState<Operacao>("+");
 	const [resultado, setResultado] = useState("");
 
+	function limpar() {
+		setValor1("");
+		setValor2("");
+		setOperacao("+");
+		setResultado("");
+	}
+
 	function calcular() {
 		const n1 = Number(valor1.replace(",", "."));
 		const n2 = Number(valor2.replace(",", "."));
@@ -64,6 +71,7 @@ export default function App() {
 			</View>
 
 			<Button title="Calcular" onPress={calcular}></Button>
+			<Button title="Limpar" onPress={limpar}></Button>
 
 			<Text style={styles.result}>Resultado: {resultado}</Text>
 		</View>
