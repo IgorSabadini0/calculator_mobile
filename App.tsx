@@ -54,7 +54,7 @@ export default function App() {
 			<Text style={styles.text}>Segundo Número</Text>
 			<TextInput style={styles.input} value={valor2} onChangeText={setValor2} keyboardType="numeric" />
 
-			<View>
+			<View style={styles.box}>
 				<Picker selectedValue={operacao} onValueChange={(v) => setOperacao(v)}>
 					<Picker.Item label="Somar (+)" value="+" />
 					<Picker.Item label="Subtrair (-)" value="-" />

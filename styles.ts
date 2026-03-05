@@ -8,6 +8,13 @@ export const styles = StyleSheet.create({
         gap: 10
     },
 
+    box: {
+        borderWidth: 1,
+        borderColor: "#AAA",
+        borderRadius: 8,
+        overflow: "hidden",
+    },
+
     title: {
         color: "#2296F3",
         fontSize: 24,
