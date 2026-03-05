@@ -5,7 +5,7 @@ export const styles = StyleSheet.create({
         flex: 1,
         padding: 20,
         justifyContent: "center",
-        gap: 10,
+        gap: 10
     },
 
     title: {
@@ -30,9 +30,11 @@ export const styles = StyleSheet.create({
 
     input: {
         borderColor: "#000000",
+        borderRadius: 8,
         borderWidth: 1,
         padding: 15,
         fontSize: 16,
-        color: "#333"
+        color: "#e026a2",
+        backgroundColor: "#F8F8FF"
     }
 })
